@@ -25,7 +25,7 @@
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BeatrizSchuindt&show_icons=true&include_all_commits=true&theme=dark&locale=pt-br" height="170" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=BeatrizSchuindt&show_icons=true&theme=dark&locale=pt-br" height="170" alt="Estatísticas do GitHub" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BeatrizSchuindt&layout=compact&langs_count=5&theme=dark&locale=pt-br" height="170" alt="Linguagens mais usadas" />
 </p>
 
